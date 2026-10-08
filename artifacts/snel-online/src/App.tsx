@@ -4,7 +4,7 @@ import { Menu, X, Pause, Play, RotateCcw, Mail, ExternalLink } from 'lucide-reac
 const B = import.meta.env.BASE_URL;
 const asset = (n: string) => `${B}brand/${n}`;
 const SITE = 'https://www.snel-online.nu';
-const MAIL = 'mailto:info@snel-online.nu?subject=Offerte%20aanvragen';
+const MAIL = 'mailto:info@kiwiwebgroep.nl?subject=Offerte%20aanvragen';
 
 type P = [number, number][];
 const LAND: P[] = [
@@ -202,7 +202,12 @@ export default function App() {
 
       <section id="contact" className="py-20 px-4 text-center bg-gradient-to-b from-[var(--mist)] to-[#bfe8fb]">
         <h2 className="bang text-5xl md:text-7xl text-[var(--sky-deep)]">Klaar voor de lancering?</h2>
-        <p className="mt-3 text-lg">Mail ons op <a className="underline font-bold" href="mailto:info@snel-online.nu">info@snel-online.nu</a></p>
+        <address className="mt-3 text-lg not-italic">
+          Rijksweg Noord 135<br />
+          6136AA Sittard
+        </address>
+        <p className="mt-3 text-lg">Bel ons op <a className="underline font-bold" href="tel:+31468502313">+31468502313</a></p>
+        <p className="mt-3 text-lg">Mail ons op <a className="underline font-bold" href="mailto:info@kiwiwebgroep.nl">info@kiwiwebgroep.nl</a></p>
         <div className="mt-6 flex flex-wrap gap-4 justify-center">
           <a href={MAIL} className="btn btn-red" data-testid="button-offerte-contact"><Mail size={18} />Offerte aanvragen</a>
           <a href={SITE} target="_blank" rel="noreferrer" className="btn btn-green" data-testid="link-origineel">Naar snel-online.nu <ExternalLink size={18} /></a>
