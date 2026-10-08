@@ -1,0 +1,28 @@
+kind = "web"
+previewPath = "/"
+title = "Snel Online"
+description = "Snel-online.nu in het bestaande thema, met een grote vliegende superheld-avatar en een transparante draaiende wereldbol."
+version = "1.0.0"
+id = "artifacts/snel-online"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 24194
+
+[services.development]
+run = "pnpm --filter @workspace/snel-online run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/snel-online", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/snel-online/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "24194"
+BASE_PATH = "/"

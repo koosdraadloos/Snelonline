@@ -1,6 +1,6 @@
-# [Project name]
+# Snel Online
 
-_Replace the heading above with the project's name, and this line with one sentence describing what this app does for users._
+Dutch Snel-online.nu website with a large flying superhero mascot and a translucent rotating globe.
 
 ## Run & Operate
 
@@ -34,7 +34,8 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 
 ## User preferences
 
-_Populate as you build — explicit user instructions worth remembering across sessions._
+- Preserve the existing snel-online.nu theme.
+- The avatar must fly across the screen like Superman, large, and make a circuit around a transparent globe rotating in the background.
 
 ## Gotchas
 
