@@ -127,7 +127,7 @@ export default function App() {
         </div>
         <div className="relative z-[2] max-w-4xl mx-auto px-4 pt-14 md:pt-20 text-center text-white">
           <h1 className="bang text-5xl sm:text-7xl md:text-8xl leading-none" style={{ textShadow: '4px 4px 0 var(--ink)' }}>Je eigen website binnen 48 uur online!</h1>
-          <p className="mt-4 text-xl md:text-2xl font-semibold" style={{ textShadow: '0 2px 0 #0b2a3d99' }}>Voor maar <span className="bang text-4xl text-yellow-300">&euro;199</span> een nieuwe website voor je bedrijf</p>
+          <p className="mt-4 text-xl md:text-2xl font-semibold" style={{ textShadow: '0 2px 0 #0b2a3d99' }}>Al vanaf <span className="bang text-4xl text-yellow-300">&euro;249</span> een nieuwe website voor je bedrijf</p>
           <p className="text-sm opacity-90">Prijs excl. 21% BTW</p>
           <div className="mt-6 flex flex-wrap gap-4 justify-center">
             <a href={MAIL} className="btn btn-red" data-testid="button-offerte-hero">Offerte aanvragen</a>
@@ -145,7 +145,7 @@ export default function App() {
       </section>
 
       <section id="aanbod" className="max-w-6xl mx-auto px-4 py-20">
-        <h2 className="bang text-4xl md:text-6xl text-[var(--sky-deep)]">Wat krijg je allemaal bij een website voor &euro;199?</h2>
+        <h2 className="bang text-4xl md:text-6xl text-[var(--sky-deep)]">Wat krijg je allemaal bij een website al vanaf &euro;249?</h2>
         <p className="mt-3 text-lg max-w-2xl">Je krijgt alles wat je nodig hebt voor een succesvolle en goed vindbare website voor je bedrijf.</p>
         <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {features.map(([img, t, d], i) => (
