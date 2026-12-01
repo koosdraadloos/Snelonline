@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
+import FlyingHero from './FlyingHero';
 import { Menu, X, Pause, Play, RotateCcw, Mail, ExternalLink } from 'lucide-react';
 
 const B = import.meta.env.BASE_URL;
@@ -122,9 +123,7 @@ export default function App() {
 
       <section id="top" className="hero">
         <div className="globe"><Globe running={running} runKey={runKey} /></div>
-        <div key={runKey} className="flyer" aria-hidden="true">
-          <img src={asset('snel-hero.png')} alt="" data-testid="img-flying-mascot" />
-        </div>
+        <FlyingHero running={running} runKey={runKey} />
         <div className="relative z-[2] max-w-4xl mx-auto px-4 pt-14 md:pt-20 text-center text-white">
           <h1 className="bang text-5xl sm:text-7xl md:text-8xl leading-none" style={{ textShadow: '4px 4px 0 var(--ink)' }}>Je eigen website binnen 48 uur online!</h1>
           <p className="mt-4 text-xl md:text-2xl font-semibold" style={{ textShadow: '0 2px 0 #0b2a3d99' }}>Al vanaf <span className="bang text-4xl text-yellow-300">&euro;249</span> een nieuwe website voor je bedrijf</p>

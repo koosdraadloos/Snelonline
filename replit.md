@@ -35,7 +35,7 @@ _Describe the high-level user-facing capabilities of this app once they exist._
 ## User preferences
 
 - Preserve the existing snel-online.nu theme.
-- The avatar must fly across the screen like Superman, large, and make a circuit around a transparent globe rotating in the background.
+- The avatar must fly across the screen like Superman, large, and make a circuit around a transparent globe rotating in the background. Use a genuine flying pose and a separately fluttering cape, not a rotated standing image.
 
 ## Gotchas
 
