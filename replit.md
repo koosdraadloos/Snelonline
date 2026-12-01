@@ -30,7 +30,7 @@ _Populate as you build — non-obvious choices a reader couldn't infer from the 
 
 ## Product
 
-_Describe the high-level user-facing capabilities of this app once they exist._
+Naast websites biedt Snel Online maatwerk webapplicaties en AI-integraties. Een team van specialisten helpt direct, ook bij complexe vraagstukken. SEO-tests en regelmatige beveiligingsaudits maken deel uit van de dienstverlening.
 
 ## User preferences
 

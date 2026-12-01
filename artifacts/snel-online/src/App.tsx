@@ -175,6 +175,36 @@ export default function App() {
         </div>
       </section>
 
+      <section id="maatwerk" className="max-w-6xl mx-auto px-4 py-20" aria-labelledby="maatwerk-title">
+        <h2 id="maatwerk-title" className="bang text-4xl md:text-6xl text-[var(--sky-deep)]">Ook voor maatwerk staan onze specialisten klaar</h2>
+        <p className="mt-4 text-lg max-w-3xl">Van maatwerk webapplicaties tot AI-integraties: ons team van specialisten kan je meteen helpen. Ook bij complexe vraagstukken denken we met je mee en bouwen we een oplossing die past bij jouw bedrijf.</p>
+        <div className="mt-10 grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <article className="card p-6">
+            <img src={asset('cms.png')} alt="" className="h-14 mb-4" />
+            <h3 className="text-xl font-bold">Maatwerk webapplicaties</h3>
+            <p className="mt-3 text-sm leading-relaxed">Een standaardoplossing niet genoeg? Wij ontwikkelen webapplicaties op maat, afgestemd op jouw wensen en werkprocessen.</p>
+          </article>
+          <article className="card p-6">
+            <img src={asset('modules.png')} alt="" className="h-14 mb-4" />
+            <h3 className="text-xl font-bold">AI-integraties</h3>
+            <p className="mt-3 text-sm leading-relaxed">We integreren AI in je webapplicatie of bestaande systemen, zodat je slimmer kunt werken en processen kunt automatiseren.</p>
+          </article>
+          <article className="card p-6">
+            <img src={asset('seo.png')} alt="" className="h-14 mb-4" />
+            <h3 className="text-xl font-bold">SEO-tests</h3>
+            <p className="mt-3 text-sm leading-relaxed">Met SEO-tests brengen we verbeterpunten voor de vindbaarheid van je website in kaart en helpen we je gericht verder.</p>
+          </article>
+          <article className="card p-6">
+            <img src={asset('ssl.png')} alt="" className="h-14 mb-4" />
+            <h3 className="text-xl font-bold">Beveiligingsaudits</h3>
+            <p className="mt-3 text-sm leading-relaxed">We voeren regelmatig beveiligingsaudits uit om kwetsbaarheden op te sporen. Zo blijven we aandacht besteden aan veiligheid en krijg je de support die je verdient.</p>
+          </article>
+        </div>
+        <div className="mt-10">
+          <a href="tel:+31468502313" className="btn btn-green" data-testid="button-spreek-specialist">Spreek een specialist</a>
+        </div>
+      </section>
+
       <section id="designs" className="max-w-6xl mx-auto px-4 py-20 text-center">
         <h2 className="bang text-4xl md:text-6xl text-[var(--sky-deep)]">Kies je favoriete design</h2>
         <div className="mt-8 flex flex-wrap justify-center gap-8">
