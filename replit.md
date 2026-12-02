@@ -36,6 +36,7 @@ Naast websites biedt Snel Online maatwerk webapplicaties en AI-integraties. Een 
 
 - Preserve the existing snel-online.nu theme.
 - The avatar must fly across the screen like Superman, large, and make a circuit around a transparent globe rotating in the background. Use a genuine flying pose and a separately fluttering cape, not a rotated standing image.
+- Klantdemo's mogen niet in het menu of via zichtbare links op de website staan. Bij de Boileau-demo moet de adresbalk op het eigen domein blijven; het achterliggende Replit-adres is geen klantgerichte verwijzing.
 
 ## Gotchas
 
